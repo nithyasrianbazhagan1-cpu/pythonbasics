@@ -1,2 +1,3 @@
-name=input(:Enter your name:)
-print(f"Welocome to this program, {name}!"})
+name=input("Enter your name:")
+print(f"Welcome to this program, {name}!")
+print("I hope you have a great time!")
